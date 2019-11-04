@@ -1,0 +1,1 @@
+We had a guest lecture given by Rick, who makes exhibitions for museums. 
