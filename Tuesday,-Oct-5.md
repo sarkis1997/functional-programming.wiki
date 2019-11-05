@@ -37,7 +37,7 @@ I've also practiced to clean data from a dataset. I used the column study debt o
 6. if ('Geen studieschuld') --> 0
 7. if ('Meer dan ....) --> remove 'meer dan'
 
-`
+```
 function CleanAndCalcAverage() {
     string
         .split(/\n/)
@@ -45,7 +45,7 @@ function CleanAndCalcAverage() {
             
         })
 }
-`
+```
 
 ### ----
 
