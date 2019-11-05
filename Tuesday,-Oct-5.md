@@ -25,3 +25,28 @@ SELECT	 ?herkomst ?herkomstLabel ?herkomstLabelSub ?herkomstLabelSubSub ?herkoms
 ```
 
 I am fetching the main category 'Geografische herkomst'. From there I am narrowing the category down to subcategories. The next step is to collect all the objects of it and count.
+
+### ----
+
+I've also practiced to clean data from a dataset. I used the column study debt of the CMD survey dataset. My goal was to achieve a clean dataset with average study debts. So to do it I had to write a code that does things step for step.
+1. String to array
+2. For each item of the array -> if: contains '-' --> remove and split to array.
+3. Now for each item I would have a array with 2 values --> add up the numbers and divide by 2
+4. There is also empty fields --> do nothing
+5. Fields that contain a string ('Geen studieschuld') & ('Meer dan ..) --> clean up
+6. if ('Geen studieschuld') --> 0
+7. if ('Meer dan ....) --> remove 'meer dan'
+
+`
+function CleanAndCalcAverage() {
+    string
+        .split(/\n/)
+        .forEach(() => {
+            
+        })
+}
+`
+
+### ----
+
+Further I've pitched my concept to Cindy. She was excited about it and hadn't any comment on it.
