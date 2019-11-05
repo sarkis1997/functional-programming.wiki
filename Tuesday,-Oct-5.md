@@ -1,1 +1,3 @@
 I had set my project up with Node and Express. After a while I was thinking, why should I even need it? I am building a small application and as the assessment is to work with html blocks, it's easier to use html with vanilla js. I don't need any server side rendering, because I can do it with client side rendering, so the Express server is also unnecessary. The reason I used node, was because I had used it in the first Svelte project. In conclusion, I've set up a new structure and removed node and npm from my app.
+
+So the next step in developing my app, was to decide which data I need to fetch. So I took a look at the query. 
