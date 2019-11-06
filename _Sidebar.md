@@ -11,4 +11,4 @@
     * [Wednesday, Nov 13]()
     * [Thursday, Nov 14]()
     * [Friday, Nov 15]()
-  * [Cleaned Dataset]()
+  * [Cleaned Dataset](https://github.com/sarkis1997/functional-programming/wiki/Cleaned-dataset)
