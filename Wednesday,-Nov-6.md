@@ -30,7 +30,7 @@ this worked for one item
 ```
 return array[1].split('-')
 ```
-so the problem is the loop.
+so the problem is the loop.\
 **...A few hours later**
 
 ```
@@ -64,4 +64,3 @@ function CleanData() {
     }).join("\r\n") //makes string (with new line) of the items array
 }
 ```
-
