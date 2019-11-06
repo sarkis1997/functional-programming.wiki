@@ -7,6 +7,7 @@ function CleanData() {
 
     let newArray = function() {
             for (i = 0; i < array.length; i++) {
+                array[i].split('-')
         }
         return newArray
     }
