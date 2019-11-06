@@ -24,3 +24,9 @@ and
        return item.split('-')
     })
 ```
+
+this worked for one item
+```
+return array[1].split('-')
+```
+so the problem is the loop, but I still can't figure out why.
