@@ -30,4 +30,38 @@ this worked for one item
 ```
 return array[1].split('-')
 ```
-so the problem is the loop, but I still can't figure out why.
+so the problem is the loop.
+...A few hours later
+
+```
+
+function CleanData() {
+    const array = string.split(/\n/)
+    const items = array.map(item => {
+        return item.split('-')
+    })
+
+    return items.map(item => {
+        if (item.length == 1) {
+            return item[0]
+        }
+
+        // If it's not one item => 'Geen studieschuld or something',
+        // it's a range of numbers (a.k.a. [[1500][2000]])
+        let range = item.map(value => {
+            // Because quirks
+            if (value.includes(', ')) {
+                return Number(value.split(', ')[0]) // Throw away second value after ,
+            }
+
+            return Number(value) // array of numbers
+        })
+
+
+        return range.reduce((average, currentNumber) => {
+            return (average + currentNumber) / range.length
+        }).toString().replace('.', ',') //Make string of number + replaces the decimal
+    }).join("\r\n") //makes string (with new line) of the items array
+}
+```
+
