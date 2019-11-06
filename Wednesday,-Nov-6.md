@@ -11,13 +11,14 @@ function CleanData() {
         return newArray
     }
 ```
+and
 
 ```
     for (let i of array) {
         return i.split('-')
     }
 ```
-
+and
 ```
    array.forEach(item => {
        return item.split('-')
