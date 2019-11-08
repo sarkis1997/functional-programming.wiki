@@ -14,3 +14,4 @@
   * [Cleaned Dataset](https://github.com/sarkis1997/functional-programming/wiki/Cleaned-dataset)
     * [Pattern](https://github.com/sarkis1997/functional-programming/wiki/Cleaned-dataset#pattern)
     * [Complete Code](https://github.com/sarkis1997/functional-programming/wiki/Code-cleaned-dataset)
+  * [Functional Programming](https://github.com/sarkis1997/functional-programming/wiki/Functional-programming)
