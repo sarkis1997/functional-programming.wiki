@@ -1,4 +1,5 @@
-```let string = `Hoe hoog is je studieschuld op dit moment?
+```
+let string = `Hoe hoog is je studieschuld op dit moment?
 1000-5000
 Geen studieschuld
 5000-10000
@@ -113,4 +114,5 @@ function CleanData() {
         }).toString().replace('.', ',') //Make string of number + replaces the decimal
     }).join("\r\n") //makes string (with new line) of the items array
     
-}```
+}
+```
