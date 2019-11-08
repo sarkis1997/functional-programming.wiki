@@ -1,1 +1,7 @@
-# What I think of it
+The most important concept of functional programming is the concept of pure functions.\
+The output of a function should only depend on its input.\
+Functional programming should not cause side-effects, so it should not rely on any outside value to produce a return value.\
+
+The benefits are that it's easy to follow and that it's reusable.
+
+Another concept is that manipulating data is by passing functions into functions. --> Higher order functions
