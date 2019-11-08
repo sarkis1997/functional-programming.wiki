@@ -1,3 +1,7 @@
+The survey had a column containing the study debt of each student.
+Each cell was filled with 2 numbers concatenated with a '-'.
+The purpose of my code is to calculate the average of this two numbers.
+
 Still trying to clean up the data.
 I've tried functions like:
 
