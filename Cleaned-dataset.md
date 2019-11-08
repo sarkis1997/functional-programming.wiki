@@ -64,6 +64,3 @@ function CleanData() {
     }).join("\r\n") //makes string (with new line) of the items array
 }
 ```
-
-Hierbij heb ik de ingevoerde getallen omgerekend naar een gemiddelde.
-Het enige wat nog resteert is om alle teksten aan te passen naar getallen.
