@@ -1,8 +1,26 @@
-The survey had a column containing the study debt of each student.
+### About
+The CMD survey dataset had a column containing the study debt of each student.
 Each cell was filled with 2 numbers concatenated with a '-'.
 The purpose of my code is to calculate the average of this two numbers.
 
-Still trying to clean up the data.
+### First step of thinking:
+
+String to array\
+For each item of the array -> if: contains '-' --> remove and split to array.\
+Now for each item I would have a array with 2 values --> add up the numbers and divide by 2\
+There is also empty fields --> do nothing\
+Fields that contain a string ('Geen studieschuld') & ('Meer dan ..) --> clean up\
+if ('Geen studieschuld') --> 0\
+if ('Meer dan ....) --> remove 'meer dan'\
+function CleanAndCalcAverage() {\
+    string\
+        .split(/\n/)\
+        .forEach(() => {\
+            \
+        })\
+}
+
+
 I've tried functions like:
 
 ```
