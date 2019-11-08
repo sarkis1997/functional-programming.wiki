@@ -86,3 +86,13 @@ function CleanData() {
     }).join("\r\n") //makes string (with new line) of the items array
 }
 ```
+
+### Pattern
+```
+const array = string.split(/\n/)
+    const items = array.map(item => {
+        return item.split('-')
+    })
+```
+
+
