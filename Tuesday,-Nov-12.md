@@ -46,3 +46,18 @@ So the function I wrote is reusable for every query I want to fetch data for.
 
 The only problem I'm struggling with is that every time I call this fetch function, it saves all the data in the same array (`fetchedData`).\
 I need to figure out a way to fix this issue, so I can make links between the nested objects of the dataset.
+
+I've sold this issue through the following code:\
+```
+fetchData(url, herkomst)
+	.then(data => {
+		let newArr = data.map(
+			item => {
+				return item
+			}
+		)
+		console.log(newArr)
+	});
+```
+I fetch the data through the function that returns the data.\
+After fetching, I can do anything with the data, like for instance looping through it and making a new array which I console.log.
