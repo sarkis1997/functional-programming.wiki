@@ -20,6 +20,7 @@ let dataRaw = [];
 
 Now I am fetching data like:
 
+```
 const newQuery = function(x, y) {
 	return (x+"?query="+ encodeURIComponent(y) +"&format=json");
 };
