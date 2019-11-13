@@ -7,8 +7,8 @@
     * [Friday, Nov 8](https://github.com/sarkis1997/functional-programming/wiki/Friday,-Nov-8)
   * Week 2
     * [Monday, Nov 11](https://github.com/sarkis1997/functional-programming/wiki/Monday,-Nov-11)
-    * [Tuesday, Nov 12]()
-    * [Wednesday, Nov 13]()
+    * [Tuesday, Nov 12](https://github.com/sarkis1997/functional-programming/wiki/Tuesday,-Nov-12)
+    * [Wednesday, Nov 13](https://github.com/sarkis1997/functional-programming/wiki/Wednesday,-Nov-13)
     * [Thursday, Nov 14]()
     * [Friday, Nov 15]()
   * [Cleaned Dataset](https://github.com/sarkis1997/functional-programming/wiki/Cleaned-dataset)
