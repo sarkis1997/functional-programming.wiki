@@ -87,3 +87,178 @@ The variable is the amount of study debt, which is displayed in ranges or text.
 | Geen studieschuld                          |
 | Geen studieschuld                          |
 | 10000-15000                                |
+
+```
+
+## Complete code
+function CleanData() {
+    const array = string.split(/\n/)
+    const items = array.map(item => {
+        return item.split('-')
+    })
+
+    return items.map(item => {
+        if (item.length == 1) {
+            return item[0]
+        }
+
+        // If it's not one item => 'Geen studieschuld or something',
+        // it's a range of numbers (a.k.a. [[1500][2000]])
+        let range = item.map(value => {
+            // Because quirks
+            if (value.includes(', ')) {
+                return Number(value.split(', ')[0]) // Throw away second value after ,
+            }
+
+            return Number(value) // array of numbers
+        })
+
+
+        return range.reduce((average, currentNumber) => {
+            return (average + currentNumber) / range.length
+        }).toString().replace('.', ',') //Make string of number + replaces the decimal
+    }).join("\r\n") //makes string (with new line) of the items array
+}
+```
+
+### Pattern
+```
+const array = string.split(/\n/)
+    const items = array.map(item => {
+        return item.split('-')
+    })
+```
+1. Split the string into an array based on new line and store in const array.
+2. Map (makes new array based after executing function for each item) array into const items.\
+Split each item to 2 numbers and return it to const items.\
+<br>
+<hr>
+<br>
+
+``` 
+return items.map(item => { }
+```
+* In this function will be the following logic.
+* 1.1 if statement
+```
+if (item.length == 1) {
+            return item[0]
+        }
+```
+* else statement
+* 2.1 create variable
+    * If: a item contains 1 name(key) --> return the first value of this object (which in this case is a string that didn't contain 2 numbers).
+    * else: create a variable that contains: (this is because some faulty survey answer that contains 4 numbers.)
+    * map function which tests each value on containing a ','
+        * if true:
+           1. return the strings as Numbers
+           2. split the value on the first ',' (which throws away the second value)
+        * else: return the strings as Numbers
+```
+let range = item.map(value => {
+            // Because quirks
+            if (value.includes(', ')) {
+                return Number(value.split(', ')[0]) // Throw away second value after ,
+            }
+
+            return Number(value) // array of numbers
+        })
+```
+* 2.2 last step
+    * return function to items.map function and reduces all values to a single value with some logic.
+    * Logic for reduce() --> accumulator + currentNumber --> counts up all the numbers and divide by the length of the items.
+    * Turn the number into a string
+    * Replace all '.' with ','
+    * Join() turns the array into a string, the parameter I passed adds a new line for each array element when concatenating to string. (So I can copy paste the string back into the Excel sheet)
+```
+        return range.reduce((average, currentNumber) => {
+            return (average + currentNumber) / range.length
+        }).toString().replace('.', ',') //Make string of number + replaces the decimal
+    }).join("\r\n") //makes string (with new line) of the items array
+}
+```
+## Result
+| Hoe hoog is je studieschuld op dit moment? |
+|--------------------------------------------|
+| 3000                                       |
+| Geen studieschuld                          |
+| 7500                                       |
+| Geen studieschuld                          |
+| 3000                                       |
+| Geen studieschuld                          |
+| 22500                                      |
+| Geen studieschuld                          |
+| Geen studieschuld                          |
+|                                            |
+| Geen studieschuld                          |
+| 17500                                      |
+| 12500                                      |
+| Geen studieschuld                          |
+| Geen studieschuld                          |
+| Geen studieschuld                          |
+| 7500                                       |
+| 17500                                      |
+| 17500                                      |
+|                                            |
+| Meer dan 25000                             |
+| 7500                                       |
+| 17500                                      |
+| Geen studieschuld                          |
+| 7500                                       |
+| 8333,333333                                |
+| Geen studieschuld                          |
+| Geen studieschuld                          |
+| Geen studieschuld                          |
+| 12500                                      |
+| 7500                                       |
+| 22500                                      |
+| 12500                                      |
+| 3000                                       |
+| 3000                                       |
+| Geen studieschuld                          |
+| 3000                                       |
+|                                            |
+| Geen studieschuld                          |
+| Geen studieschuld                          |
+| Geen studieschuld                          |
+| 12500                                      |
+| Meer dan 25000                             |
+| 12500                                      |
+| Geen studieschuld                          |
+| 17500                                      |
+| 7500                                       |
+| 3000                                       |
+| Geen studieschuld                          |
+| Meer dan 25000                             |
+| 3000                                       |
+| Meer dan 25000                             |
+| 17500                                      |
+| 12500                                      |
+| 7500                                       |
+| 7500                                       |
+| 17500                                      |
+| 7500                                       |
+| Geen studieschuld                          |
+| Meer dan 25000                             |
+| 22500                                      |
+| 22500                                      |
+| 3000                                       |
+| 12500                                      |
+| Geen studieschuld                          |
+| Geen studieschuld                          |
+| Geen studieschuld                          |
+| Geen studieschuld                          |
+| 3000                                       |
+| 3000                                       |
+|                                            |
+| Geen studieschuld                          |
+| 7500                                       |
+| 22500                                      |
+| 3000                                       |
+| 17500                                      |
+| Geen studieschuld                          |
+| Geen studieschuld                          |
+| Meer dan 25000                             |
+| Geen studieschuld                          |
+| Geen studieschuld                          |
+| 12500                                      |
