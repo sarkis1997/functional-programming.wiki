@@ -157,20 +157,31 @@ return items.map(item => { }
 ```
 * In this function will be the following logic.
 * 1.1 if statement
+    * if a item contains 1 name(key): 
 ```
 if (item.length == 1) {
-            return item[0]
-        }
+    if (item == "" || item == "Geen studieschuld") {
+                    return item = 0;
+                }
+    else if (item == "Hoe hoog is je studieschuld op dit moment?") {
+        return item;
+    }
+    return item = 27500
+}
 ```
-* else statement
-* 2.1 create variable
-    * If: a item contains 1 name(key) --> return the first value of this object (which in this case is a string that didn't contain 2 numbers).
-    * else: create a variable that contains: (this is because some faulty survey answer that contains 4 numbers.)
-    * map function which tests each value on containing a ','
-        * if true:
-           1. return the strings as Numbers
-           2. split the value on the first ',' (which throws away the second value)
-        * else: return the strings as Numbers
+* 1.2 if statement in if statement
+    * Check if:
+        * the values are empty or 'geen studieschuld' and return 0
+        * check if title
+        * else return 27500 (this is where the value is 'meer dan 25000')
+
+* 2.1 Else create variable
+    * create a variable 'range' to calculate the average
+        * map function which tests each value on containing a ','
+            * if true:
+               1. return the strings as Numbers
+               2. split the value on the first ',' (which throws away the second value)
+            * else: return the strings as Numbers
 ```
 let range = item.map(value => {
             // Because quirks
@@ -181,11 +192,14 @@ let range = item.map(value => {
             return Number(value) // array of numbers
         })
 ```
-* 2.2 last step
-    * return function to items.map function and reduces all values to a single value with some logic.
+* 3.1 Calculate average
+    * return function to items.map function which reduces all the range values to a single value with some logic.
     * Logic for reduce() --> accumulator + currentNumber --> counts up all the numbers and divide by the length of the items.
+    * Check if the number is a whole number by dividing by 1 and checking the remainder.
+       * if it's remainder is not 0, fix the decimals to 2 and.
+       * else return the average number
     * Turn the number into a string
-    * Replace all '.' with ','
+    * Replace all '.' with ',' for European writing style.
     * Join() turns the array into a string, the parameter I passed adds a new line for each array element when concatenating to string. (So I can copy paste the string back into the Excel sheet)
 ```
         return range.reduce((average, currentNumber) => {
