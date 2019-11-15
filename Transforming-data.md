@@ -178,87 +178,87 @@ let range = item.map(value => {
 }
 ```
 ## Result
-| Hoe hoog is je studieschuld op dit moment? |
-|--------------------------------------------|
-| 3000                                       |
-| Geen studieschuld                          |
-| 7500                                       |
-| Geen studieschuld                          |
-| 3000                                       |
-| Geen studieschuld                          |
-| 22500                                      |
-| Geen studieschuld                          |
-| Geen studieschuld                          |
-|                                            |
-| Geen studieschuld                          |
-| 17500                                      |
-| 12500                                      |
-| Geen studieschuld                          |
-| Geen studieschuld                          |
-| Geen studieschuld                          |
-| 7500                                       |
-| 17500                                      |
-| 17500                                      |
-|                                            |
-| Meer dan 25000                             |
-| 7500                                       |
-| 17500                                      |
-| Geen studieschuld                          |
-| 7500                                       |
-| 8333,333333                                |
-| Geen studieschuld                          |
-| Geen studieschuld                          |
-| Geen studieschuld                          |
-| 12500                                      |
-| 7500                                       |
-| 22500                                      |
-| 12500                                      |
-| 3000                                       |
-| 3000                                       |
-| Geen studieschuld                          |
-| 3000                                       |
-|                                            |
-| Geen studieschuld                          |
-| Geen studieschuld                          |
-| Geen studieschuld                          |
-| 12500                                      |
-| Meer dan 25000                             |
-| 12500                                      |
-| Geen studieschuld                          |
-| 17500                                      |
-| 7500                                       |
-| 3000                                       |
-| Geen studieschuld                          |
-| Meer dan 25000                             |
-| 3000                                       |
-| Meer dan 25000                             |
-| 17500                                      |
-| 12500                                      |
-| 7500                                       |
-| 7500                                       |
-| 17500                                      |
-| 7500                                       |
-| Geen studieschuld                          |
-| Meer dan 25000                             |
-| 22500                                      |
-| 22500                                      |
-| 3000                                       |
-| 12500                                      |
-| Geen studieschuld                          |
-| Geen studieschuld                          |
-| Geen studieschuld                          |
-| Geen studieschuld                          |
-| 3000                                       |
-| 3000                                       |
-|                                            |
-| Geen studieschuld                          |
-| 7500                                       |
-| 22500                                      |
-| 3000                                       |
-| 17500                                      |
-| Geen studieschuld                          |
-| Geen studieschuld                          |
-| Meer dan 25000                             |
-| Geen studieschuld                          |
-| Geen studieschuld                          |
-| 12500                                      |
+| Hoe hoog is je studieschuld op dit moment? | Hoe hoog is je studieschuld op dit moment? |
+|--------------------------------------------|--------------------------------------------|
+| 1000-5000                                  | 3000                                       |
+| Geen studieschuld                          | Geen studieschuld                          |
+| 5000-10000                                 | 7500                                       |
+| Geen studieschuld                          | Geen studieschuld                          |
+| 1000-5000                                  | 3000                                       |
+| Geen studieschuld                          | Geen studieschuld                          |
+| 20000-25000                                | 22500                                      |
+| Geen studieschuld                          | Geen studieschuld                          |
+| Geen studieschuld                          | Geen studieschuld                          |
+|                                            |                                            |
+| Geen studieschuld                          | Geen studieschuld                          |
+| 15000-20000                                | 17500                                      |
+| 10000-15000                                | 12500                                      |
+| Geen studieschuld                          | Geen studieschuld                          |
+| Geen studieschuld                          | Geen studieschuld                          |
+| Geen studieschuld                          | Geen studieschuld                          |
+| 5000-10000                                 | 7500                                       |
+| 15000-20000                                | 17500                                      |
+| 15000-20000                                | 17500                                      |
+|                                            |                                            |
+| Meer dan 25000                             | Meer dan 25000                             |
+| 5000-10000                                 | 7500                                       |
+| 15000-20000                                | 17500                                      |
+| Geen studieschuld                          | Geen studieschuld                          |
+| 5000-10000                                 | 7500                                       |
+| 5000-10000, 15000-20000                    | 8333,333333                                |
+| Geen studieschuld                          | Geen studieschuld                          |
+| Geen studieschuld                          | Geen studieschuld                          |
+| Geen studieschuld                          | Geen studieschuld                          |
+| 10000-15000                                | 12500                                      |
+| 5000-10000                                 | 7500                                       |
+| 20000-25000                                | 22500                                      |
+| 10000-15000                                | 12500                                      |
+| 1000-5000                                  | 3000                                       |
+| 1000-5000                                  | 3000                                       |
+| Geen studieschuld                          | Geen studieschuld                          |
+| 1000-5000                                  | 3000                                       |
+|                                            |                                            |
+| Geen studieschuld                          | Geen studieschuld                          |
+| Geen studieschuld                          | Geen studieschuld                          |
+| Geen studieschuld                          | Geen studieschuld                          |
+| 10000-15000                                | 12500                                      |
+| Meer dan 25000                             | Meer dan 25000                             |
+| 10000-15000                                | 12500                                      |
+| Geen studieschuld                          | Geen studieschuld                          |
+| 15000-20000                                | 17500                                      |
+| 5000-10000                                 | 7500                                       |
+| 1000-5000                                  | 3000                                       |
+| Geen studieschuld                          | Geen studieschuld                          |
+| Meer dan 25000                             | Meer dan 25000                             |
+| 1000-5000                                  | 3000                                       |
+| Meer dan 25000                             | Meer dan 25000                             |
+| 15000-20000                                | 17500                                      |
+| 10000-15000                                | 12500                                      |
+| 5000-10000                                 | 7500                                       |
+| 5000-10000                                 | 7500                                       |
+| 15000-20000                                | 17500                                      |
+| 5000-10000                                 | 7500                                       |
+| Geen studieschuld                          | Geen studieschuld                          |
+| Meer dan 25000                             | Meer dan 25000                             |
+| 20000-25000                                | 22500                                      |
+| 20000-25000                                | 22500                                      |
+| 1000-5000                                  | 3000                                       |
+| 10000-15000                                | 12500                                      |
+| Geen studieschuld                          | Geen studieschuld                          |
+| Geen studieschuld                          | Geen studieschuld                          |
+| Geen studieschuld                          | Geen studieschuld                          |
+| Geen studieschuld                          | Geen studieschuld                          |
+| 1000-5000                                  | 3000                                       |
+| 1000-5000                                  | 3000                                       |
+|                                            |                                            |
+| Geen studieschuld                          | Geen studieschuld                          |
+| 5000-10000                                 | 7500                                       |
+| 20000-25000                                | 22500                                      |
+| 1000-5000                                  | 3000                                       |
+| 15000-20000                                | 17500                                      |
+| Geen studieschuld                          | Geen studieschuld                          |
+| Geen studieschuld                          | Geen studieschuld                          |
+| Meer dan 25000                             | Meer dan 25000                             |
+| Geen studieschuld                          | Geen studieschuld                          |
+| Geen studieschuld                          | Geen studieschuld                          |
+| 10000-15000                                | 12500                                      |
