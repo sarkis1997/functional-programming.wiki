@@ -2,6 +2,12 @@
 This data contains the study debt of students.
 The variable is the amount of study debt, which is displayed in ranges or text.
 
+## Choices / Features
+* Calculate average of numbers
+* Empty cells are converted to 0
+* Textual 'no study debts' are converted to 0
+* Title is kept
+* More than 25000 is converted to 27500, because every range of numbers is increased by 5000 and the half is its average. So increasing with 2500 is in my opinion the best choice to make for the 'more than 25000' cell.
 
 | Hoe hoog is je studieschuld op dit moment? |
 |--------------------------------------------|
