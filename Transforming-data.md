@@ -88,9 +88,10 @@ The variable is the amount of study debt, which is displayed in ranges or text.
 | Geen studieschuld                          |
 | 10000-15000                                |
 
-```
 
 ## Complete code
+
+```
 function CleanData() {
     const array = string.split(/\n/)
     const items = array.map(item => {
