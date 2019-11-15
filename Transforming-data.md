@@ -133,7 +133,6 @@ const array = string.split(/\n/)
 2. Map (makes new array based after executing function for each item) array into const items.\
 Split each item to 2 numbers and return it to const items.\
 <br>
-<hr>
 <br>
 
 ``` 
